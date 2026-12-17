@@ -67,4 +67,4 @@ Next.js 16 · TypeScript · shadcn/ui · Tailwind CSS · TanStack Query · Recha
 
 ## License
 
-MIT
+Proprietary. Copyright (c) 2026 BuildITSmrt, LLC. All rights reserved. See [LICENSE](LICENSE).
